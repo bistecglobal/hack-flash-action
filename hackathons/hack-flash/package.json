@@ -23,6 +23,6 @@
   },
   "homepage": "https://github.com/bistecglobal/hack-flash-action#readme",
   "devDependencies": {
-    "cypress": "^12.8.1"
+    "cypress": "^15.10.0"
   }
 }
